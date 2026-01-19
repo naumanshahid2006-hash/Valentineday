@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy Valentine Jiyaa</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    background:#ffe6ec;
+    font-family: Arial, sans-serif;
+    text-align:center;
+    padding:30px;
+}
+h1{
+    color:#ff0066;
+    font-size:3em;
+}
+p{
+    font-size:1.4em;
+}
+button{
+    padding:12px 25px;
+    font-size:1.1em;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+}
+.yes{background:#ff4d88;color:white;}
+.no{background:#999;color:white;}
+img{
+    width:260px;
+    margin-top:20px;
+}
+audio{display:none;}
+</style>
+</head>
+
+<body>
+
+<h1>Happy Valentine Jiyaa ❤️</h1>
+
+<div id="content">
+    <p>Will you be my Valentine?</p>
+    <button class="yes" onclick="valentineYes()">YES</button>
+    <button class="no" onclick="valentineNo()">NO</button>
+</div>
+
+<audio autoplay loop>
+ <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3">
+</audio>
+
+<script>
+const content = document.getElementById("content");
+
+function valentineYes(){
+    content.innerHTML = `
+    <img src="https://i.ibb.co/0KfYhY5/cat-flower.png">
+    <p>Here it is… I love you ❤️</p>
+    <p>Do you want a gift? 🎁</p>
+    <button class="yes" onclick="giftYes()">YES</button>
+    <button class="no" onclick="giftNo()">NO</button>
+    `;
+}
+
+function valentineNo(){
+    content.innerHTML = `
+    <img src="https://i.ibb.co/4JhPQ2q/cat-beat.png">
+    <p>Why? 😢</p>
+    <p>How could you say NO?<br>Go back and say YES!</p>
+    <button class="yes" onclick="valentineYes()">Go Back</button>
+    `;
+}
+
+function giftYes(){
+    content.innerHTML = `
+    <img src="https://i.ibb.co/0KfYhY5/cat-flower.png">
+    <p>I am your gift ❤️</p>
+    <p>
+    May Allah keep us together for a lifetime,<br>
+    fill our lives with love, happiness and peace.<br>
+    Ameen 🤲
+    </p>
+    <p>
+    Thank you sooo much for coming into my life.<br>
+    I love you sooo much 💖<br>
+    Muwahhh 😘
+    </p>
+    `;
+}
+
+function giftNo(){
+    content.innerHTML = `
+    <img src="https://i.ibb.co/4JhPQ2q/cat-beat.png">
+    <p>How could you say NO? 😤</p>
+    <p>Go back and say YES!</p>
+    <button class="yes" onclick="giftYes()">YES</button>
+    `;
+}
+</script>
+
+</body>
+</html>
